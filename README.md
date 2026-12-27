@@ -14,7 +14,7 @@ boring part carefully:
 - never fills an order that reached a broken book, and tells you which ones those were.
 
 ```
-pip install git+https://github.com/OWNER/bookreplay
+pip install git+https://github.com/zhucebuliaolongchuan/bookreplay
 bookreplay teach demo          # a small made-up recording, to try things offline
 bookreplay holes demo
 bookreplay run demo --fee-rate 0.05 --fills
